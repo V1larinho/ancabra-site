@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+  <!-- ILUSTRAÇÃO PROVISÓRIA: substituir por um recorte PNG/WebP transparente (ver src/data/anatomia.js) -->
+  <defs>
+    <linearGradient id="pelo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2113"/><stop offset=".3" stop-color="#7a4520"/><stop offset=".75" stop-color="#9a5b28"/><stop offset="1" stop-color="#64391a"/>
+    </linearGradient>
+  </defs>
+  <!-- patas de trás -->
+  <g fill="#3a2113">
+    <path d="M385 480 L420 500 L408 610 L420 640 L406 740 L424 758 L384 758 L388 640 L378 605 Z"/>
+    <path d="M700 450 L750 470 L712 590 L735 625 L712 740 L732 758 L690 758 L688 628 L668 590 Z"/>
+  </g>
+  <!-- cornos -->
+  <g fill="#c9a577" stroke="#5a3b1e" stroke-width="4" stroke-linejoin="round">
+    <path d="M262 168 C268 100 318 44 430 26 C360 66 322 112 298 180 Z"/>
+    <path d="M232 170 C222 98 252 40 340 8 C290 56 266 108 266 172 Z"/>
+  </g>
+  <!-- corpo, pescoço e cabeça -->
+  <path fill="url(#pelo)" d="M226 168 C252 152 292 160 312 188 L372 170 L322 220 C340 262 372 300 430 318 C510 326 600 314 690 320 C730 316 770 332 796 362 L838 330 L834 372 C824 388 818 396 814 400 C826 450 808 500 778 516 L760 600 L782 630 L762 742 L784 760 L736 760 L734 634 L712 592 L704 522 C660 540 590 556 520 552 C470 556 420 540 386 514 L362 610 L374 638 L358 742 L378 760 L330 760 L334 640 L320 604 L318 490 C286 444 266 388 252 330 C246 312 236 302 222 296 C212 330 200 350 190 362 C186 336 186 316 186 300 C152 304 118 298 108 278 C100 262 112 248 128 236 C156 210 184 182 226 168 Z"/>
+  <!-- úbere -->
+  <path d="M628 540 C640 590 690 588 700 530 Z" fill="#b98a62"/>
+  <!-- linha dorso-lombar e face -->
+  <path d="M340 248 C368 300 410 322 470 322 C560 322 630 312 690 320 C735 320 775 338 798 366" fill="none" stroke="#2d1d0e" stroke-width="16" stroke-linecap="round"/>
+  <path d="M128 240 C170 214 205 196 244 186 L222 214 C190 222 165 238 140 262 Z" fill="#2d1d0e"/>
+  <circle cx="206" cy="216" r="9" fill="#f6cf8c"/><circle cx="204" cy="216" r="4" fill="#211c18"/>
+  <ellipse cx="124" cy="262" rx="7" ry="5" fill="#211c18"/>
+</svg>

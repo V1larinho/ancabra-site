@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+/* FONTE ANIKO: colocar os ficheiros em public/fonts/ com estes nomes.
+   Enquanto não existirem, o browser usa a fonte de recurso (Outfit 700). */
+@font-face {
+  font-family: 'Aniko';
+  src: url('/fonts/Aniko-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: 'Aniko', 'Outfit', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+
+  --color-tinta: #211c18;
+  --color-creme: #e9c278;
+  --color-creme-2: #e8c278;
+  --color-mel: #f0c169;
+  --color-sol: #f5be5a;
+  --color-badge: #f5d8a0;
+  --color-cta: #f6cf8c;
+  --color-ambar: #e6a548;
+  --color-ambar-2: #ebaa4d;
+  --color-laranja: #ef8d06;
+  --color-laranja-2: #e49134;
+  --color-ferrugem: #9e3d0c;
+  --color-serra: #63381a;
+  --color-rodape: #281e18;
+}
+
+html { background: var(--color-creme); }
+body { margin: 0; font-family: var(--font-sans); color: var(--color-tinta); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+h1, h2, .display { font-family: var(--font-display); font-weight: 700; letter-spacing: 0; }
+:focus-visible { outline: 3px solid var(--color-tinta); outline-offset: 3px; }
+.sobre-escuro :focus-visible { outline-color: var(--color-cta); }
+
+@layer components {
+  .contentor { width: min(100% - 2.5rem, 78rem); margin-inline: auto; }
+  .titulo-seccao { font-size: clamp(2rem, 3.2vw, 2.25rem); line-height: 1.28; }
+}
+
+.nav-letter { display: inline-block; white-space: pre; will-change: transform; }
+
+dialog.modal { margin: auto; padding: 0; border: 0; border-radius: 1.25rem; width: min(100% - 2rem, var(--largura, 40rem)); max-height: 90dvh; background: #fbecca; color: var(--color-tinta); }
+dialog.modal::backdrop { background: rgb(40 30 24 / 0.75); backdrop-filter: blur(4px); }
+html:has(dialog[open]) { overflow: hidden; }
+
+.sem-barra { scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.5) transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
